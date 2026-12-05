@@ -183,10 +183,7 @@ details.prof summary{cursor:pointer;font-weight:900;min-height:32px}
 /* Frutiger Aero layer */
 .aero{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
 .cloud{position:absolute;border-radius:50%;background:radial-gradient(closest-side,light-dark(rgba(255,255,255,.95),rgba(170,190,255,.16)),light-dark(rgba(255,255,255,.6),rgba(170,190,255,.08)) 60%,transparent);filter:blur(6px)}
-.bub{position:absolute;border-radius:50%;border:1.5px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.35));
- background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 9%,rgba(255,255,255,.25) 22%,rgba(160,230,255,.10) 55%,rgba(255,255,255,.35) 78%,transparent 80%);
- animation:float 14s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-26px)}}
+
 .grass{position:absolute;left:0;right:0;bottom:0;width:100%;height:120px;opacity:.95}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .grass{opacity:.45}}
 :root[data-theme=dark] .grass{opacity:.45}
@@ -228,7 +225,7 @@ details.prof summary{cursor:pointer;font-weight:900;min-height:32px}
 /* chrome swirl */
 .swirl{display:block;width:min(560px,100%);height:auto;margin:2px auto 12px;filter:drop-shadow(0 2px 2px rgba(0,40,70,.25))}
 .swirl.sm{width:min(300px,70%);margin:26px auto 8px}
-@media(prefers-reduced-motion:reduce){.bub,.holo,.sp,#map .spk,.rate button.love{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.holo,.sp,#map .spk,.rate button.love{animation:none!important}}
 .how{font-size:14px;color:var(--muted);margin-top:24px;max-width:80ch;font-weight:600}
 .how h4{color:var(--ink);margin:0 0 4px;font:400 16px Audiowide,sans-serif}
 </style>
@@ -237,7 +234,6 @@ details.prof summary{cursor:pointer;font-weight:900;min-height:32px}
 <script>try{document.documentElement.dataset.skin=localStorage.getItem("gin-skin")||"aqua"}catch(e){document.documentElement.dataset.skin="aqua"}</script>
 <div class="aero" aria-hidden="true">
   <i class="cloud" style="left:0;top:6%;width:42%;height:15vw"></i><i class="cloud" style="right:0;top:16%;width:38%;height:13vw"></i><i class="cloud" style="left:30%;top:46%;width:30vw;height:10vw;opacity:.7"></i><i class="cloud" style="right:10%;top:72%;width:34vw;height:11vw;opacity:.8"></i>
-  <i class="bub" style="left:6%;top:30%;width:70px;height:70px"></i><i class="bub" style="left:12%;top:62%;width:34px;height:34px;animation-delay:-4s"></i><i class="bub" style="right:5%;top:40%;width:90px;height:90px;animation-delay:-7s"></i><i class="bub" style="right:18%;top:8%;width:28px;height:28px;animation-delay:-2s"></i><i class="bub" style="left:48%;top:84%;width:46px;height:46px;animation-delay:-9s"></i><i class="bub" style="left:38%;top:14%;width:20px;height:20px;animation-delay:-5s"></i>
   <svg class="grass" viewBox="0 0 1200 120" preserveAspectRatio="none"><defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6f03c"/><stop offset=".5" stop-color="#5cc218"/><stop offset="1" stop-color="#2f8f0a"/></linearGradient><linearGradient id="gr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9ff8a" stop-opacity=".9"/><stop offset="1" stop-color="#7fd321" stop-opacity=".2"/></linearGradient></defs><path d="M0 70 C200 40 380 60 600 52 C820 44 1000 30 1200 56 V120 H0Z" fill="url(#gr)"/><path d="M0 70 C200 40 380 60 600 52 C820 44 1000 30 1200 56 L1200 66 C1000 42 820 56 600 62 C380 70 200 52 0 80Z" fill="url(#gr2)"/><g fill="#fff"><circle cx="140" cy="84" r="4"/><circle cx="420" cy="78" r="3"/><circle cx="760" cy="74" r="4"/><circle cx="980" cy="70" r="3"/><circle cx="1110" cy="82" r="4"/></g><g fill="#ffd400"><circle cx="140" cy="84" r="1.6"/><circle cx="420" cy="78" r="1.2"/><circle cx="760" cy="74" r="1.6"/><circle cx="980" cy="70" r="1.2"/><circle cx="1110" cy="82" r="1.6"/></g></svg>
 </div>
 <div class="band"><div class="wrap">
